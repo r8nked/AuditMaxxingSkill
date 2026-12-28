@@ -1,0 +1,5 @@
+{
+  "min_sessions": 5,
+  "description_limit": 300,
+  "split_above_tokens": 800
+}

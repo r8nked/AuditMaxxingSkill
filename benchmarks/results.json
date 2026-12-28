@@ -1,0 +1,120 @@
+{
+  "tool_search": [
+    {
+      "repo": "web-app",
+      "before": 1576,
+      "after": 189,
+      "saved_percent": 88.0,
+      "by_source": {
+        "instructions": 997,
+        "memory-index": 218,
+        "skills": 137,
+        "mcp": 224
+      },
+      "percent_without_split": 26.4,
+      "memories": {
+        "keep": 2,
+        "shorten": 2,
+        "archive": 4,
+        "pinned": 0
+      }
+    },
+    {
+      "repo": "python-api",
+      "before": 1457,
+      "after": 158,
+      "saved_percent": 89.2,
+      "by_source": {
+        "instructions": 985,
+        "memory-index": 111,
+        "skills": 137,
+        "mcp": 224
+      },
+      "percent_without_split": 23.3,
+      "memories": {
+        "keep": 2,
+        "shorten": 0,
+        "archive": 3,
+        "pinned": 0
+      }
+    },
+    {
+      "repo": "monorepo",
+      "before": 1467,
+      "after": 137,
+      "saved_percent": 90.7,
+      "by_source": {
+        "instructions": 1030,
+        "memory-index": 76,
+        "skills": 137,
+        "mcp": 224
+      },
+      "percent_without_split": 22.2,
+      "memories": {
+        "keep": 1,
+        "shorten": 0,
+        "archive": 2,
+        "pinned": 0
+      }
+    }
+  ],
+  "upfront": [
+    {
+      "repo": "web-app",
+      "before": 5745,
+      "after": 302,
+      "saved_percent": 94.7,
+      "by_source": {
+        "instructions": 997,
+        "memory-index": 218,
+        "skills": 137,
+        "mcp": 4393
+      },
+      "percent_without_split": 77.8,
+      "memories": {
+        "keep": 2,
+        "shorten": 2,
+        "archive": 4,
+        "pinned": 0
+      }
+    },
+    {
+      "repo": "python-api",
+      "before": 5626,
+      "after": 271,
+      "saved_percent": 95.2,
+      "by_source": {
+        "instructions": 985,
+        "memory-index": 111,
+        "skills": 137,
+        "mcp": 4393
+      },
+      "percent_without_split": 78.1,
+      "memories": {
+        "keep": 2,
+        "shorten": 0,
+        "archive": 3,
+        "pinned": 0
+      }
+    },
+    {
+      "repo": "monorepo",
+      "before": 5636,
+      "after": 250,
+      "saved_percent": 95.6,
+      "by_source": {
+        "instructions": 1030,
+        "memory-index": 76,
+        "skills": 137,
+        "mcp": 4393
+      },
+      "percent_without_split": 77.8,
+      "memories": {
+        "keep": 1,
+        "shorten": 0,
+        "archive": 2,
+        "pinned": 0
+      }
+    }
+  ]
+}
